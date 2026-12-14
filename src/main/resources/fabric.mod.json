@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wwe_championship_belt",
+  "version": "1.0.0",
+  "name": "WWE Championship Belt",
+  "description": "The WWE Championship Belt: a high-damage melee weapon with heavy knockback, a Rock Bottom explosion on hit, and Strength/Resistance boosts.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdev.wwebelt.WweChampionshipBelt"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11"
+  }
+}

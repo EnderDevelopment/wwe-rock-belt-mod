@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NGN",
+    "GLG",
+    "NGN"
+  ],
+  "key": {
+    "N": "minecraft:gold_ingot",
+    "G": "minecraft:diamond",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "wwe_championship_belt:championship_belt",
+    "count": 1
+  }
+}
